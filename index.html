@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christmas Tree</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='52'%3E🎄%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene" aria-label="Animated Christmas tree">
+      <canvas id="sky" aria-hidden="true"></canvas>
+
+      <header class="window-bar">
+        <span class="filename">Christmas_tree</span>
+        <div class="window-controls" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </div>
+      </header>
+
+      <div class="moon" aria-hidden="true"></div>
+      <div id="tree" class="tree" aria-hidden="true"></div>
+      <div id="star" class="star" aria-hidden="true"></div>
+
+      <h1 id="greeting" class="greeting">MERRY CHRISTMAS 2026</h1>
+
+      <aside id="code-panel" class="code-panel" aria-label="Python source code">
+        <pre id="code-lines"></pre>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
